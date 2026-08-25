@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Locker Room × Eric Giglione Campaign | Personal Brand Proposal | ALLCAPS MEDIA</title>
+<meta name="description" content="A personal brand campaign for Eric Giglione featuring The Locker Room. 3 videos a week, 6 short clips, full distribution, and sponsor integration. Built by ALLCAPS MEDIA.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eric.allcapsmedia.com">
+<meta property="og:title" content="The Locker Room × Eric Giglione Campaign">
+<meta property="og:description" content="A production and distribution engine for Coach Giggs. 3 videos a week, 6 short clips, full brand build. Built by ALLCAPS MEDIA.">
+<meta property="og:image" content="https://eric.allcapsmedia.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="The Locker Room">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Locker Room × Eric Giglione Campaign">
+<meta name="twitter:description" content="Coach Giggs. The Locker Room. 3x a week. Full production and distribution engine.">
+<meta name="twitter:image" content="https://eric.allcapsmedia.com/og-image.png">
+
+<meta name="theme-color" content="#FFFFFF">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg-base: #FFFFFF;
+  --bg-soft: #F5F7FA;
+  --bg-card: #FFFFFF;
+  --bg-card-elevated: #FAFBFC;
+  --bg-dark: #0A1628;
+  --bg-dark-elevated: #0F1D34;
+  --border-subtle: #E4E9F0;
+  --border-default: #D0D8E2;
+  --border-bright: #A9B7C7;
+  --text-primary: #0A1628;
+  --text-secondary: #4A5B72;
+  --text-muted: #8494A8;
+  --text-on-dark: #F5F7FA;
+  --text-on-dark-soft: #A4B4C8;
+  --accent-navy: #0A1628;
+  --accent-blue: #0055FF;
+  --accent-blue-bright: #2979FF;
+  --accent-cyan: #00E5FF;
+  --accent-cyan-bright: #40F5FF;
+  --accent-silver: #C0C7D0;
+  --silver-gradient: linear-gradient(135deg, #E8ECF0 0%, #C0C7D0 50%, #A9B4C2 100%);
+  --neon-gradient: linear-gradient(135deg, #0055FF 0%, #00E5FF 100%);
+  --neon-glow: 0 0 24px rgba(0, 229, 255, 0.4), 0 0 48px rgba(0, 85, 255, 0.2);
+  --shadow-card: 0 4px 24px -6px rgba(10, 22, 40, 0.08);
+  --shadow-hover: 0 12px 40px -10px rgba(10, 22, 40, 0.16);
+  --shadow-glow: 0 0 60px rgba(0, 229, 255, 0.25);
+  --font-display: 'Anton', 'Arial Black', sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============ AMBIENT BACKGROUND ============ */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 40% at 80% 10%, rgba(0, 85, 255, 0.05) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 10% 60%, rgba(0, 229, 255, 0.04) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+main { position: relative; z-index: 1; }
+
+/* ============ NAV ============ */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  text-transform: uppercase;
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--accent-navy);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-icon::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 45%, rgba(0, 229, 255, 0.3) 50%, transparent 55%);
+  animation: shine 4s ease-in-out infinite;
+}
+
+@keyframes shine {
+  0%, 100% { transform: translateX(-100%); }
+  50% { transform: translateX(100%); }
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(--accent-blue); }
+
+.nav-cta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--accent-blue);
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border: 1px solid var(--accent-blue);
+  border-radius: 100px;
+}
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .nav-cta { display: none; }
+}
+
+/* ============ HERO ============ */
+.hero {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 96px 32px 64px;
+  position: relative;
+}
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+  padding: 10px 18px;
+  border: 1px solid rgba(0, 85, 255, 0.3);
+  background: rgba(0, 85, 255, 0.04);
+  border-radius: 100px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+  box-shadow: 0 0 12px var(--accent-cyan);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.3); }
+}
+
+.hero-headline {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(3rem, 9vw, 8rem);
+  line-height: 0.9;
+  letter-spacing: 0.005em;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  margin-bottom: 32px;
+  max-width: 1200px;
+}
+
+.hero-headline .accent-line {
+  display: block;
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  position: relative;
+}
+
+.hero-headline .accent-line::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 120px;
+  height: 4px;
+  background: var(--neon-gradient);
+  border-radius: 2px;
+  box-shadow: var(--neon-glow);
+}
+
+.hero-lede {
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--text-secondary);
+  max-width: 720px;
+  margin: 48px 0 32px;
+  font-weight: 400;
+}
+
+.hero-lede strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.hero-meta span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-meta strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* ============ SECTIONS ============ */
+section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 96px 32px;
+  position: relative;
+}
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+  margin-bottom: 24px;
+}
+
+.section-label::before {
+  content: '';
+  width: 32px;
+  height: 2px;
+  background: var(--neon-gradient);
+  border-radius: 1px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+  max-width: 900px;
+}
+
+.section-intro {
+  font-size: 1.0625rem;
+  color: var(--text-secondary);
+  max-width: 720px;
+  line-height: 1.65;
+  margin-bottom: 64px;
+}
+
+/* ============ MISSION GRID ============ */
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .mission-grid { grid-template-columns: 1fr; }
+}
+
+.mission-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 40px 32px;
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.mission-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent-blue);
+}
+
+.mission-num {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 1;
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 28px;
+}
+
+.mission-card h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.5rem;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  color: var(--text-primary);
+}
+
+.mission-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* ============ THE PACKAGE (main pricing card) ============ */
+.package-section {
+  background: var(--bg-dark);
+  color: var(--text-on-dark);
+  padding: 120px 32px;
+  border-radius: 32px;
+  max-width: 1320px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.package-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 40% at 80% 20%, rgba(0, 229, 255, 0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 20% 80%, rgba(0, 85, 255, 0.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.package-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+}
+
+.package-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.package-section .section-label {
+  color: var(--accent-cyan);
+}
+
+.package-section .section-title {
+  color: var(--text-on-dark);
+  margin-bottom: 20px;
+}
+
+.package-section .section-intro {
+  color: var(--text-on-dark-soft);
+  margin-bottom: 72px;
+}
+
+.package-card {
+  background: var(--bg-dark-elevated);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 56px;
+  position: relative;
+  overflow: hidden;
+}
+
+.package-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--neon-gradient);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .package-card { padding: 40px 28px; }
+  .package-section { padding: 80px 24px; border-radius: 24px; }
+}
+
+.package-header {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: end;
+  padding-bottom: 48px;
+  margin-bottom: 48px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 900px) {
+  .package-header { grid-template-columns: 1fr; gap: 32px; }
+}
+
+.package-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  margin-bottom: 16px;
+}
+
+.package-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--text-on-dark);
+  margin-bottom: 20px;
+}
+
+.package-name .highlight {
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.package-tagline {
+  color: var(--text-on-dark-soft);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  max-width: 480px;
+}
+
+/* Pricing Toggle */
+.pricing-block {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.pricing-toggle {
+  display: flex;
+  gap: 4px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 4px;
+  border-radius: 100px;
+  margin-bottom: 24px;
+}
+
+.toggle-btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--text-on-dark-soft);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 12px 18px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.25s;
+  font-weight: 500;
+}
+
+.toggle-btn.active {
+  background: var(--neon-gradient);
+  color: var(--bg-dark);
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 229, 255, 0.25);
+}
+
+.price-display {
+  min-height: 160px;
+}
+
+.price-option {
+  display: none;
+}
+
+.price-option.active {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.price-row .currency {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  color: var(--text-on-dark-soft);
+}
+
+.price-row .amount {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 4.5rem;
+  letter-spacing: 0.005em;
+  line-height: 1;
+  color: var(--text-on-dark);
+}
+
+.price-row .period {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-on-dark-soft);
+  margin-left: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.price-savings {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  padding: 6px 12px;
+  background: rgba(0, 229, 255, 0.1);
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  border-radius: 100px;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.price-note {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--text-on-dark-soft);
+  margin-top: 16px;
+  text-transform: uppercase;
+}
+
+/* ============ DELIVERABLES ============ */
+.deliverables-heading {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  margin-bottom: 32px;
+}
+
+.deliverables-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px 48px;
+}
+
+@media (max-width: 768px) {
+  .deliverables-grid { grid-template-columns: 1fr; gap: 4px 0; }
+}
+
+.deliverable {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.95rem;
+  color: var(--text-on-dark-soft);
+  line-height: 1.5;
+}
+
+.deliverable-icon {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  border-radius: 6px;
+  background: var(--neon-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.deliverable-icon::after {
+  content: '';
+  width: 8px;
+  height: 5px;
+  border-left: 2px solid var(--bg-dark);
+  border-bottom: 2px solid var(--bg-dark);
+  transform: rotate(-45deg) translate(1px, -1px);
+}
+
+.deliverable-text strong {
+  color: var(--text-on-dark);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* ============ WEEKLY OUTPUT BADGES ============ */
+.output-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 56px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 768px) {
+  .output-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+.stat-block {
+  text-align: left;
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 3rem;
+  line-height: 1;
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-on-dark-soft);
+}
+
+/* ============ WHY US SECTION ============ */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .why-grid { grid-template-columns: 1fr; }
+}
+
+.why-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 40px;
+  position: relative;
+  transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+.why-card:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: var(--border-bright);
+}
+
+.why-card-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+  margin-bottom: 20px;
+}
+
+.why-card h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.75rem;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.why-card p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.why-card p strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* ============ EPISODE STRUCTURE ============ */
+.episode-block {
+  background: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  padding: 56px;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .episode-block { padding: 32px 24px; }
+}
+
+.episode-block::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--neon-gradient);
+}
+
+.episode-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+  padding: 6px 14px;
+  background: rgba(0, 85, 255, 0.08);
+  border-radius: 100px;
+  margin-bottom: 24px;
+}
+
+.episode-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+  margin-bottom: 32px;
+}
+
+.episode-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+  .episode-timeline { grid-template-columns: 1fr; gap: 20px; }
+}
+
+.timeline-slot {
+  padding: 24px 20px;
+  border-left: 1px solid var(--border-default);
+  position: relative;
+}
+
+.timeline-slot:first-child { border-left: none; padding-left: 0; }
+
+@media (max-width: 900px) {
+  .timeline-slot { border-left: none; border-top: 1px solid var(--border-default); padding: 20px 0; }
+  .timeline-slot:first-child { border-top: none; padding-top: 0; }
+}
+
+.timeline-time {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-blue);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.timeline-heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.25rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.timeline-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* ============ LAUNCH TIMELINE ============ */
+.launch-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+@media (max-width: 900px) {
+  .launch-timeline { grid-template-columns: 1fr; gap: 20px; }
+}
+
+.launch-step {
+  padding: 32px 24px;
+  border-left: 2px solid var(--border-subtle);
+  position: relative;
+}
+
+.launch-step:first-child { border-left: none; padding-left: 0; }
+
+@media (max-width: 900px) {
+  .launch-step { border-left: none; border-top: 2px solid var(--border-subtle); padding: 24px 0; }
+  .launch-step:first-child { border-top: none; padding-top: 0; }
+}
+
+.launch-step::before {
+  content: '';
+  position: absolute;
+  top: 32px;
+  left: -8px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+  box-shadow: 0 0 0 4px rgba(0, 85, 255, 0.1), 0 0 16px var(--accent-cyan);
+}
+
+.launch-step:first-child::before { left: 0; }
+
+@media (max-width: 900px) {
+  .launch-step::before { left: 0; top: -8px; }
+  .launch-step:first-child::before { top: 0; }
+}
+
+.launch-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-blue);
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.launch-heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.35rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.launch-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ============ FINAL CTA ============ */
+.final-cta-wrap {
+  padding: 96px 32px;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.final-cta {
+  padding: 88px 56px;
+  background: var(--bg-dark);
+  border-radius: 32px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 20%, rgba(0, 229, 255, 0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 20% 80%, rgba(0, 85, 255, 0.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.final-cta::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+}
+
+.final-cta-content { position: relative; z-index: 1; }
+
+.final-cta .cta-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  padding: 8px 16px;
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  background: rgba(0, 229, 255, 0.05);
+  border-radius: 100px;
+  margin-bottom: 32px;
+}
+
+.final-cta h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  letter-spacing: 0.005em;
+  line-height: 0.95;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  color: var(--text-on-dark);
+}
+
+.final-cta h2 .accent {
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.final-cta p {
+  color: var(--text-on-dark-soft);
+  max-width: 600px;
+  margin: 0 auto 40px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 18px 32px;
+  border-radius: 100px;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--neon-gradient);
+  color: var(--bg-dark);
+  box-shadow: 0 8px 32px rgba(0, 229, 255, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 229, 255, 0.5);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-on-dark);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+/* ============ FOOTER ============ */
+footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 40px 32px 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.footer-meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ============ ANIMATIONS ============ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-headline, .hero-lede, .hero-meta, .eyebrow-pill {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.hero-lede { animation-delay: 0.15s; opacity: 0; }
+.hero-meta { animation-delay: 0.3s; opacity: 0; }
+
+.package-card { animation: fadeInUp 0.6s ease forwards; }
+
+/* ============ NEON UNDERLINE HELPER ============ */
+.neon-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.neon-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--neon-gradient);
+  border-radius: 2px;
+  box-shadow: var(--neon-glow);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="brand-mark">
+      <div class="brand-icon">LR</div>
+      <span>The Locker Room Campaign</span>
+    </div>
+    <div class="nav-links">
+      <a href="#mission">Mission</a>
+      <a href="#package">Package</a>
+      <a href="#why">Why Us</a>
+      <a href="#launch">Launch</a>
+    </div>
+    <span class="nav-cta">Prepared for Coach Giggs</span>
+  </div>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="eyebrow-pill"><span class="eyebrow-dot"></span>Production Proposal · Confidential</span>
+  <h1 class="hero-headline">
+    The Locker Room<br>
+    Eric Giglione<br>
+    <span class="accent-line">Campaign.</span>
+  </h1>
+  <p class="hero-lede"><strong>The complete production and distribution engine for Coach Giggs.</strong> Three episodes a week. Six short clips. Full personal brand social operation. Sponsor slots built in. Made to make Coach unmissable across every platform.</p>
+  <div class="hero-meta">
+    <span>Prepared by <strong>ALLCAPS MEDIA</strong></span>
+    <span>For <strong>Eric Giglione · Coach Giggs</strong></span>
+    <span><strong>One Package. One Price. One Coach.</strong></span>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section id="mission">
+  <div class="section-label">01 · The Mission</div>
+  <h2 class="section-title">Three jobs. One engine.</h2>
+  <p class="section-intro">The Locker Room has always had a purpose. This campaign codifies it and puts modern production behind it. Every video we make serves these three outcomes, in this order.</p>
+
+  <div class="mission-grid">
+    <div class="mission-card">
+      <div class="mission-num">01</div>
+      <h3>Get The Message Out.</h3>
+      <p>Inspire, challenge, motivate. The original mission. Salespeople, entrepreneurs, sales leaders, and business owners come here to level up their professional and personal game. Coach Giggs is the voice.</p>
+    </div>
+    <div class="mission-card">
+      <div class="mission-num">02</div>
+      <h3>Grow SalesMonster.</h3>
+      <p>Every episode carries branded bookends promoting Salesmonster.AI. The Locker Room becomes the top of the funnel. Viewers become followers. Followers become members. Members become affiliates.</p>
+    </div>
+    <div class="mission-card">
+      <div class="mission-num">03</div>
+      <h3>Promote The Network.</h3>
+      <p>Sponsor slots for the brands Coach Giggs wants to lift up. Ray Katina Mercedes. Client brands. Wall Street partners. Rotating placements built into every episode when we want them.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THE PACKAGE -->
+<section id="package">
+  <div class="package-section">
+    <div class="package-inner">
+      <div class="section-label">02 · The Package</div>
+      <h2 class="section-title">One package. Built for the Coach.</h2>
+      <p class="section-intro">No tiers. No confusion. One package that beats the competition on price, output, and quality. And an annual option that lands two months of production in your pocket.</p>
+
+      <div class="package-card">
+        <div class="package-header">
+          <div>
+            <div class="package-tag">The Coach Giggs Campaign</div>
+            <h3 class="package-name">The Locker Room<br><span class="highlight">Campaign.</span></h3>
+            <p class="package-tagline">Full production of The Locker Room. Full personal brand distribution. Sponsor-ready. Built for Coach Giggs to show up, deliver, and dominate.</p>
+          </div>
+
+          <div class="pricing-block">
+            <div class="pricing-toggle" role="tablist">
+              <button class="toggle-btn active" data-target="monthly" role="tab">Monthly</button>
+              <button class="toggle-btn" data-target="annual" role="tab">Annual · Save 2 Mo</button>
+            </div>
+
+            <div class="price-display">
+              <div class="price-option active" id="monthly">
+                <div class="price-row">
+                  <span class="currency">$</span>
+                  <span class="amount">1,400</span>
+                  <span class="period">/ month</span>
+                </div>
+                <p class="price-note">Month to month. Cancel anytime.</p>
+              </div>
+              <div class="price-option" id="annual">
+                <div class="price-row">
+                  <span class="currency">$</span>
+                  <span class="amount">14,000</span>
+                  <span class="period">/ year</span>
+                </div>
+                <span class="price-savings">✦ Save $2,800 · 2 Months Free</span>
+                <p class="price-note">Paid in full. Full campaign locked in.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="deliverables-heading">What's Included</div>
+
+        <div class="deliverables-grid">
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>3 Locker Room Episodes / Week</strong>Full 3 minute videos. Coach Giggs record, we handle every frame after.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>6 Short Clips / Week</strong>2 short form clips per episode. TikTok, Reels, Shorts ready. Boom boom, hit highlights.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>SalesMonster.AI Bookends</strong>Custom intro and outro promoting Salesmonster on every episode. Swappable for sponsors.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Sponsor Slot Production</strong>When you want to promote Ray Katina or any brand, we build the slot and integrate it. No extra charge.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Custom Show Branding</strong>New Locker Room graphics package. Intro, outro, lower thirds, dynamic captions, thumbnails.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Full 6 Platform Distribution</strong>Locker Room accounts: YouTube, Instagram, TikTok, Facebook, LinkedIn, X. Posted, tagged, optimized.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Personal Brand Cross Posting</strong>Every episode also lands on Eric's personal accounts. Double the surface area. Double the shot at going viral.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Weekly Email to Your 10K List</strong>Curated digest of the week's Locker Rooms sent to your existing subscriber list. Every Friday.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Personal Brand Social Management</strong>Story reposts, engagement, comment triage on Eric's personal Instagram and LinkedIn. Light touch, consistent.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Bi Weekly 30 Min Strategy Call</strong>Direct with Peter. Every other week. Trends, upcoming topics, sponsor pipeline, performance.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Trend Content Consulting</strong>Ranking videos, list videos, hot take videos. We tell you what's working and what to record next.</div>
+          </div>
+
+          <div class="deliverable">
+            <div class="deliverable-icon"></div>
+            <div class="deliverable-text"><strong>Monthly Performance Report</strong>What worked, what didn't, what to double down on. Real numbers, plain English.</div>
+          </div>
+        </div>
+
+        <div class="output-stats">
+          <div class="stat-block">
+            <div class="stat-value">3</div>
+            <div class="stat-label">Episodes / Week</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-value">6</div>
+            <div class="stat-label">Short Clips / Week</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-value">12</div>
+            <div class="stat-label">Posts / Week Total</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-value">6</div>
+            <div class="stat-label">Platforms Live</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="section-label">03 · Why ALLCAPS Media</div>
+  <h2 class="section-title">The difference is in the details.</h2>
+  <p class="section-intro">The Locker Room deserves modern production. Not the same edit style from five years ago. Not a part time gig. A team that treats this like the flagship it is.</p>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-card-tag">Production Quality</div>
+      <h3>Modern Edits. Current Trends.</h3>
+      <p>AI B-roll. High velocity captions. Dynamic animations. The stuff that keeps people watching in 2026, not 2020. Every video edited to compete with what's actually working on the algorithm right now, not what worked five years ago.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-card-tag">Full Ownership</div>
+      <h3>One Team. Full Stack.</h3>
+      <p>You get a team of 20 across web, design, video, and project management. No hunting for freelancers. No coordinating between vendors. <strong>Coach records. We handle everything else.</strong> Publishing, cross posting, sponsor integration, reporting.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-card-tag">Sponsor Engine</div>
+      <h3>Sponsor Slots Built In.</h3>
+      <p>When you want to promote Ray Katina Mercedes, a client, or a Wall Street partner, we build the slot into the episode. Sponsors get real production, not a name drop. That makes them easier to sell and more likely to renew.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-card-tag">Distribution Depth</div>
+      <h3>6 Platforms. 12 Posts. Weekly.</h3>
+      <p>Every Locker Room lands on YouTube, Instagram, TikTok, Facebook, LinkedIn, and X. Both Locker Room accounts and Eric's personal accounts. <strong>12 total posts per week</strong> from 3 recordings. That is the leverage.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EPISODE STRUCTURE -->
+<section id="structure">
+  <div class="section-label">04 · What An Episode Looks Like</div>
+  <h2 class="section-title">Three minutes of Coach.</h2>
+  <p class="section-intro">Every Locker Room follows the same structure. Predictable for the viewer. Predictable for the sponsor. Predictable for Coach when he records.</p>
+
+  <div class="episode-block">
+    <span class="episode-tag">◆ Episode Structure</span>
+    <h3 class="episode-title">The Locker Room · Standard Format</h3>
+
+    <div class="episode-timeline">
+      <div class="timeline-slot">
+        <div class="timeline-time">0:00 → 0:15</div>
+        <h4 class="timeline-heading">The Cold Open</h4>
+        <p class="timeline-desc">Sponsor bookend. SalesMonster.AI or rotating sponsor slot. Coach opens with the hook: "Welcome to The Locker Room. Coach Giggs here."</p>
+      </div>
+      <div class="timeline-slot">
+        <div class="timeline-time">0:15 → 2:30</div>
+        <h4 class="timeline-heading">The Message</h4>
+        <p class="timeline-desc">The core message. Sales, mindset, business, life. Coach delivers. B-roll, graphics, and captions layered to match the energy.</p>
+      </div>
+      <div class="timeline-slot">
+        <div class="timeline-time">2:30 → 2:45</div>
+        <h4 class="timeline-heading">The Challenge</h4>
+        <p class="timeline-desc">The takeaway. What to do about it. Coach hits the audience with the ask, the reflection, or the mission for the week.</p>
+      </div>
+      <div class="timeline-slot">
+        <div class="timeline-time">2:45 → 3:00</div>
+        <h4 class="timeline-heading">The Signoff</h4>
+        <p class="timeline-desc">Closing sponsor bookend. Follow, subscribe, join the Locker Room. Coach Giggs signs off. Cut to logo. Ship it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAUNCH TIMELINE -->
+<section id="launch">
+  <div class="section-label">05 · How We Launch</div>
+  <h2 class="section-title">Ten days to live.</h2>
+  <p class="section-intro">From green light to first episode public. Coach's only obligation in week one is the kickoff call and the first batch of recordings.</p>
+
+  <div class="launch-timeline">
+    <div class="launch-step">
+      <div class="launch-num">Days 1 → 2</div>
+      <h4 class="launch-heading">Kickoff</h4>
+      <p class="launch-desc">Strategy call with Coach. Brand refresh directions locked. Sponsor slots inventory. Distribution accounts audited and access transferred.</p>
+    </div>
+    <div class="launch-step">
+      <div class="launch-num">Days 3 → 5</div>
+      <h4 class="launch-heading">Brand Build</h4>
+      <p class="launch-desc">New Locker Room show branding designed. Intro and outro animations, lower thirds, thumbnail template, dynamic caption style, sponsor slot templates.</p>
+    </div>
+    <div class="launch-step">
+      <div class="launch-num">Days 6 → 8</div>
+      <h4 class="launch-heading">First Recordings</h4>
+      <p class="launch-desc">Coach records the first batch. Editing begins immediately. Cross-posting workflows set up. Weekly email template built. Personal social management goes live.</p>
+    </div>
+    <div class="launch-step">
+      <div class="launch-num">Days 9 → 10</div>
+      <h4 class="launch-heading">Go Live</h4>
+      <p class="launch-desc">First Locker Room drops. Full distribution. Weekly email hits the 10K list. Reporting dashboard shared with Coach. Rhythm is officially in motion.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="final-cta-wrap">
+  <div class="final-cta">
+    <div class="final-cta-content">
+      <span class="cta-eyebrow"><span style="width:6px;height:6px;background:var(--accent-cyan);border-radius:50%;box-shadow:0 0 8px var(--accent-cyan);"></span>Ready When You Are</span>
+      <h2>Let's get the <span class="accent">Locker Room</span><br>back on the air.</h2>
+      <p>Reply with monthly or annual and we'll send the agreement and onboarding within 24 hours. Production can start the moment kickoff is scheduled.</p>
+      <div class="cta-buttons">
+        <a href="https://calendly.com/allcapsmedia/strategycall?back=1" target="_blank" rel="noopener" class="btn btn-primary">Let's Do This →</a>
+        <a href="https://calendly.com/allcapsmedia/strategycall?back=1" target="_blank" rel="noopener" class="btn btn-secondary">I Have Questions</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-icon">LR</div>
+      <span>The Locker Room × Eric Giglione</span>
+    </div>
+    <div class="footer-meta">Designed and produced by ALLCAPS MEDIA · 2026</div>
+  </div>
+</footer>
+
+<script>
+// Pricing toggle
+const toggleBtns = document.querySelectorAll('.toggle-btn');
+const priceOptions = document.querySelectorAll('.price-option');
+
+toggleBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    toggleBtns.forEach(b => b.classList.remove('active'));
+    priceOptions.forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.target).classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
